@@ -1,14 +1,16 @@
 # SS Conference Tracker App
 
-**Version 3.8.28, built 2026-12-09 04:34 ET**
+**Version 3.8.29, built 2026-12-09 10:25 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.28
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.29
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
 
-New in 3.8.28: new-user pop-up (Ronald 118A 119A 120A), in the same style as the old one-time Home Screen tip, which it replaces. After each sign-in on each phone, tablet or computer, "Use SS Conferences like an app" lists only the steps not yet done on that device: on a phone or tablet, Set up Face ID and Add to Home Screen; on a computer, Set up Face ID or Windows Hello and Install with Chrome. Buttons: Set Up Face ID Now (starts it at once, shown while Face ID is not set up on the device), Show Me How (opens the Help steps) and Not Now (shown again at the next sign-in), plus a Don't show this again box (this device). It stops once both steps are done on the device. Not shown in View As or while the Start Screen tiles are up. Help gains Install the app on a computer (Chrome). Training Status builds the same pop-up (shared note, 9 Dec). No database change.
+New in 3.8.29: the Face ID step only when needed (Ronald 121B). Signing in with Face ID or a passkey on a device now counts as Face ID set up on that device, so the new-user pop-up stops asking there. If Set Up Face ID Now (pop-up or Menu) finds Face ID already set up on the device, it says "Face ID is already set up on this device." and drops the step instead of showing an error. A cancelled Face ID prompt now says "cancelled" instead of "could not be set up". A passkey on another device does not count. Training Status gets the same change (shared note, 9 Dec). No database change.
+
+Also in 3.8.28: new-user pop-up (Ronald 118A 119A 120A), in the same style as the old one-time Home Screen tip, which it replaces. After each sign-in on each phone, tablet or computer, "Use SS Conferences like an app" lists only the steps not yet done on that device: on a phone or tablet, Set up Face ID and Add to Home Screen; on a computer, Set up Face ID or Windows Hello and Install with Chrome. Buttons: Set Up Face ID Now (starts it at once, shown while Face ID is not set up on the device), Show Me How (opens the Help steps) and Not Now (shown again at the next sign-in), plus a Don't show this again box (this device). It stops once both steps are done on the device. Not shown in View As or while the Start Screen tiles are up. Help gains Install the app on a computer (Chrome). Training Status builds the same pop-up (shared note, 9 Dec). No database change.
 
 Also in 3.8.27: Start Screen has one admin section for both apps (Ronald 117A). Admin → Start Screen now has a Conference Tracker part and a Training Status part (everyone with Training Status access; shown to the owner and Training Admins; uses Training Status's own ts_start_choice_list and ts_set_start_choice, unchanged). Training Status removes its own admin list. In Settings, Start Screen now saves the moment Off or On is tapped (Ronnie, Intake IN-626 1A), the same as in Training Status. No database change.
 
