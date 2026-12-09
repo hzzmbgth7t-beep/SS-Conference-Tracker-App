@@ -1,14 +1,16 @@
 # SS Conference Tracker App
 
-**Version 3.8.25, built 2026-11-27 14:10 ET**
+**Version 3.8.26, built 2026-12-08 23:14 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.25
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.26
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
 
-New in 3.8.25: Card Reader, matching the Training Status app (Ronald 106A, 107A). Select Image on the Add Card form, between Read Card and Scan Code, reads a picture you already have: your photos open, not the camera, and the picture is read and saved the same way as a camera picture (reduced copy kept with the card, removed on export). A title printed on two lines is joined ("Senior RMS Implementation" + "Specialist"; "Director of" + "Emergency Services"). A rank before a name (Capt., Lt., Sgt. and similar) is no longer taken as the first name. Switched-off buttons look dim. Save Card is never switched off: while a Reason or a last name / agency is missing it looks dim with a note saying what is missing; tapping it turns the note amber and goes to the missing field. No database change.
+New in 3.8.26: Start Screen (Ronald 110A 111B 112A 113A). The Card Reader / Conference App choice after sign-in is now a per-person setting, off unless turned on: with it off the app opens straight into the Conference App (Overview), also when arriving from Training Status. Each person can turn it on or off in Settings (Start Screen). Every admin can see and change it for anyone with Conference Tracker access in Admin → Start Screen; the person can still change it in their own Settings. Uses Start_Screen_Step_v3.8.26.sql (run 12/08/2026): two admin-only functions, admin_start_choice_list and admin_set_start_choice.
+
+Also in 3.8.25: Card Reader, matching the Training Status app (Ronald 106A, 107A). Select Image on the Add Card form, between Read Card and Scan Code, reads a picture you already have: your photos open, not the camera, and the picture is read and saved the same way as a camera picture (reduced copy kept with the card, removed on export). A title printed on two lines is joined ("Senior RMS Implementation" + "Specialist"; "Director of" + "Emergency Services"). A rank before a name (Capt., Lt., Sgt. and similar) is no longer taken as the first name. Switched-off buttons look dim. Save Card is never switched off: while a Reason or a last name / agency is missing it looks dim with a note saying what is missing; tapping it turns the note amber and goes to the missing field. No database change.
 
 Also in 3.8.24: Request a Change (admins, Ronald 101B, 102B, 103A, 104A). In a show's pop-up, under Notes, admins have Request a Change: add attendees (Southern Software people only; someone already attending or already on the request is refused), tick attendees to remove, new dates, venue or booth, and an optional comment. No payment changes and no approval step. It is saved as a purple Change Request note; the app conversation processes it at its next check (updates the Conferences and Events calendar, tells the workbook conversation to log the change, closes the note). Not available in View As. Uses Change_Request_Step_v3.8.24.sql (run 11/26/2026): note type Change Request, only Admin-tab accounts can add one, and a note's type cannot be switched to or from it.
 
