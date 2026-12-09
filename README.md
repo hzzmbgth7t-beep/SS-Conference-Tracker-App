@@ -1,14 +1,16 @@
 # SS Conference Tracker App
 
-**Version 3.8.26, built 2026-12-08 23:14 ET**
+**Version 3.8.27, built 2026-12-08 23:49 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.26
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.27
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
 
-New in 3.8.26: Start Screen (Ronald 110A 111B 112A 113A). The Card Reader / Conference App choice after sign-in is now a per-person setting, off unless turned on: with it off the app opens straight into the Conference App (Overview), also when arriving from Training Status. Each person can turn it on or off in Settings (Start Screen). Every admin can see and change it for anyone with Conference Tracker access in Admin → Start Screen; the person can still change it in their own Settings. Uses Start_Screen_Step_v3.8.26.sql (run 12/08/2026): two admin-only functions, admin_start_choice_list and admin_set_start_choice.
+New in 3.8.27: Start Screen has one admin section for both apps (Ronald 117A). Admin → Start Screen now has a Conference Tracker part and a Training Status part (everyone with Training Status access; shown to the owner and Training Admins; uses Training Status's own ts_start_choice_list and ts_set_start_choice, unchanged). Training Status removes its own admin list. In Settings, Start Screen now saves the moment Off or On is tapped (Ronnie, Intake IN-626 1A), the same as in Training Status. No database change.
+
+Also in 3.8.26: Start Screen (Ronald 110A 111B 112A 113A). The Card Reader / Conference App choice after sign-in is now a per-person setting, off unless turned on: with it off the app opens straight into the Conference App (Overview), also when arriving from Training Status. Each person can turn it on or off in Settings (Start Screen). Every admin can see and change it for anyone with Conference Tracker access in Admin → Start Screen; the person can still change it in their own Settings. Uses Start_Screen_Step_v3.8.26.sql (run 12/08/2026): two admin-only functions, admin_start_choice_list and admin_set_start_choice.
 
 Also in 3.8.25: Card Reader, matching the Training Status app (Ronald 106A, 107A). Select Image on the Add Card form, between Read Card and Scan Code, reads a picture you already have: your photos open, not the camera, and the picture is read and saved the same way as a camera picture (reduced copy kept with the card, removed on export). A title printed on two lines is joined ("Senior RMS Implementation" + "Specialist"; "Director of" + "Emergency Services"). A rank before a name (Capt., Lt., Sgt. and similar) is no longer taken as the first name. Switched-off buttons look dim. Save Card is never switched off: while a Reason or a last name / agency is missing it looks dim with a note saying what is missing; tapping it turns the note amber and goes to the missing field. No database change.
 
