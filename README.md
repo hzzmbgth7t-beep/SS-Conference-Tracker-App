@@ -1,12 +1,14 @@
 # SS Conference Tracker App
 
-**Version 3.8.33, built 2026-12-09 20:56 ET**
+**Version 3.8.34, built 2026-12-09 21:42 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.33
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.34
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
+
+New in 3.8.34: Add a user boxes are labelled (Ronald 137A). Name comes first, then Email, which fills in from the name (first initial + last name @southernsoftware.com) and can still be typed over. No database change.
 
 New in 3.8.33: Nucleus Projects Only and the owner's name (Ronald 135A 136A). Admin → Users has a Nucleus Projects Only box in each person's Apps and Access and in Add a user (owner only; not on your own account). Such a person opens Training Status straight to Nucleus Projects; no Training Status tick is needed, an invite for them opens Training Status, and this app sends them to Training Status instead of saying no access. The user list shows them as Nucleus Projects only. Uses Training Status's own functions (ts_nucleus_only_list, ts_set_nucleus_only) and my_app_access's nucleus_only, added by Training Status 9 Dec. The no-access message and Help now use the name Ronn. No Conference Tracker database change; no user-service change.
 
