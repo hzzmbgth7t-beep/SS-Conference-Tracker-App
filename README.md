@@ -1,12 +1,14 @@
 # SS Conference Tracker App
 
-**Version 3.8.35, built 2026-12-14 10:46 ET**
+**Version 3.8.36, built 2026-12-14 13:54 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.35
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.36
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
+
+New in 3.8.36: App Data Admin (Ronald 139A, Training Status request). Admin → Users: an App Data Admin (Training Status) box in each person's Apps and Access (owner only), for people with Training Status access who are not Nucleus Projects only; it saves at once. In Training Status that person can edit or delete anyone's app notes and see Note History. Uses Training Status's own functions (ts_app_data_admin_list, ts_set_app_data_admin). No Conference Tracker database change.
 
 New in 3.8.35: Help > About (Ronald 138A). An About section at the top of Help shows the current version, when it was built, the link to this version (…?v=version) and what changed in it; it updates itself with every new version. The source zip now also holds tsconfig.json and tailwind.config.cjs. No database change.
 
