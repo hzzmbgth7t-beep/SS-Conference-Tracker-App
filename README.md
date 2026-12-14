@@ -1,12 +1,14 @@
 # SS Conference Tracker App
 
-**Version 3.8.34, built 2026-12-09 21:42 ET**
+**Version 3.8.35, built 2026-12-14 10:46 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.34
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.35
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
+
+New in 3.8.35: Help > About (Ronald 138A). An About section at the top of Help shows the current version, when it was built, the link to this version (…?v=version) and what changed in it; it updates itself with every new version. The source zip now also holds tsconfig.json and tailwind.config.cjs. No database change.
 
 New in 3.8.34: Add a user boxes are labelled (Ronald 137A). Name comes first, then Email, which fills in from the name (first initial + last name @southernsoftware.com) and can still be typed over. No database change.
 
