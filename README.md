@@ -1,12 +1,14 @@
 # SS Conference Tracker App
 
-**Version 3.8.36, built 2026-12-14 13:54 ET**
+**Version 3.8.37, built 2026-12-15 13:59 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.36
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.37
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
+
+New in 3.8.37: User Guide page and a shorter Help (Ronald 142A-146A). guide.html, published beside index.html, is the User Guide with pictures and opens without a Claude account (made-up sample data only; one guide with a For Administrators section; 'For app version 3.8.37' at top and bottom). It opens from Menu → User Guide, the link at the top of Help and the User Guide link on the sign-in screen. Help is now a quick reference: About, Getting started, Home Screen / install steps, What's new (last 5 versions), Quick reference and a link to the guide; admins also keep How data and updates get in and Rules and cautions (in the app only). The old Claude guide documents are retired. Upload index.html, README.md and guide.html. No database change.
 
 New in 3.8.36: App Data Admin (Ronald 139A, Training Status request). Admin → Users: an App Data Admin (Training Status) box in each person's Apps and Access (owner only), for people with Training Status access who are not Nucleus Projects only; it saves at once. In Training Status that person can edit or delete anyone's app notes and see Note History. Uses Training Status's own functions (ts_app_data_admin_list, ts_set_app_data_admin). No Conference Tracker database change.
 
