@@ -1,12 +1,14 @@
 # SS Conference Tracker App
 
-**Version 3.8.37, built 2026-12-15 13:59 ET**
+**Version 3.8.38, built 2026-12-16 23:15 ET**
 
-Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.37
+Open the newest version: https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/?v=3.8.38
 
 Regular address (bookmarks and Home Screen): https://hzzmbgth7t-beep.github.io/SS-Conference-Tracker-App/
 
 SS Conferences, the Southern Software conference tracker: Overview, Card Reader, Money (amounts accounts), Evidence (admins) and Help chosen from a menu, reading the Supabase database after sign-in, with a State filter and a My shows button on every view, plus an Admin view for users with the admin permission (the owner also manages users there). Approved devices stay signed in until the next app update; Face ID / passkey sign-in is available.
+
+New in 3.8.38: Back to App in the User Guide (Ronald 153A, same as Training Status v=2026-12-16e). guide.html has a short bar at the top that stays while scrolling, with an outlined '‹ Back to App' button (larger tap area). Tapping it closes the guide; if the window stays open (for example in a Home Screen app), it opens ./?v=3.8.38 after 250 ms. Headings keep clear of the bar. No database change.
 
 New in 3.8.37: User Guide page and a shorter Help (Ronald 142A-146A). guide.html, published beside index.html, is the User Guide with pictures and opens without a Claude account (made-up sample data only; one guide with a For Administrators section; 'For app version 3.8.37' at top and bottom). It opens from Menu → User Guide, the link at the top of Help and the User Guide link on the sign-in screen. Help is now a quick reference: About, Getting started, Home Screen / install steps, What's new (last 5 versions), Quick reference and a link to the guide; admins also keep How data and updates get in and Rules and cautions (in the app only). The old Claude guide documents are retired. Upload index.html, README.md and guide.html. No database change.
 
